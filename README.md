@@ -3,7 +3,7 @@
 1 439 строк: система `Playrooms95`, 177 реплик скрепки Балли, почта, магазин, 40-колоночный телетекст и 4 кириллических шрифта (`v1.0`, Steam `1.0.2`, сборка `26705387`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/playrooms-ru/releases/download/v1.0.0/Playrooms-RU-v1.0.zip)** · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
+**[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/playrooms-ru/releases/download/v1.0.0/Playrooms-RU-v1.0.zip)** · [Все версии](https://github.com/neoru-droid/playrooms-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
 
 ![Playrooms - Русификатор](docs/screenshots/cover_wide.png)
 
@@ -11,6 +11,17 @@
 1. **Windows:** закройте игру, распакуйте архив и запустите `Playrooms-RU-Setup.exe` -> **«Установить русификатор»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
 2. **Steam Deck / Linux:** распакуйте архив в одну папку и выполните `sh install-steamdeck.sh` рядом с `.exe`.
 3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике.
+
+После установки папка игры выглядит так:
+
+```text
+Playrooms/
+  Playrooms.exe
+  Playrooms_Data/
+    StreamingAssets/aa/catalog.bin
+    StreamingAssets/aa/StandaloneWindows64/
+  ru_backup_orig/
+```
 
 ## Что внутри
 - Меню, настройки, ночные предупреждения, `mail.exe`, `shop.exe`, `skills.exe`, гардероб роботов, сапёр «Шарики» и 177 реплик Балли.
