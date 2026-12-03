@@ -1,16 +1,16 @@
 # Playrooms - Русификатор
 
-1 439 строк: система `Playrooms95`, 177 реплик скрепки Балли, почта, магазин, 40-колоночный телетекст и 4 кириллических шрифта (`v1.0`, Steam `1.0.2`, сборка `26705387`, Windows и Steam Deck).
+1 439 строк: система `Playrooms95`, 177 реплик скрепки Балли, почта, магазин, 40-колоночный телетекст и 4 кириллических шрифта (`v1.1`, 0 `.exe`, Steam `1.0.2`, сборка `26705387`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/playrooms-ru/releases/download/v1.0.0/Playrooms-RU-v1.0.zip)** · [Все версии](https://github.com/neoru-droid/playrooms-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
+**[Скачать русификатор v1.1 (0 .exe, ZIP)](https://github.com/neoru-droid/playrooms-ru/releases/latest)** · **VirusTotal:** [0/63](https://www.virustotal.com/gui/file/4b9fab800dc5879abc78e0a6fbd26742f531c04138fba644ef5d2107ec4922ab) · [Все версии](https://github.com/neoru-droid/playrooms-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
 
 ![Playrooms - Русификатор](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `Playrooms-RU-Setup.exe` -> **«Установить русификатор»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
-2. **Steam Deck / Linux:** распакуйте архив в одну папку и выполните `sh install-steamdeck.sh` рядом с `.exe`.
-3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике.
+1. **Windows (0 .exe):** закройте игру, распакуйте архив целиком и запустите `Playrooms-RU-Install.bat` -> **«Установить русификатор»**.
+2. **Steam Deck / Linux:** распакуйте архив целиком и выполните `chmod +x install-steamdeck.sh && ./install-steamdeck.sh`.
+3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике (или `./install-steamdeck.sh --uninstall`).
 
 После установки папка игры выглядит так:
 
