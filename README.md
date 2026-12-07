@@ -1,9 +1,9 @@
 # Playrooms - Русификатор
 
-1 439 строк: система `Playrooms95`, 177 реплик скрепки Балли, почта, магазин, 40-колоночный телетекст и 4 кириллических шрифта (`v1.1`, 0 `.exe`, Steam `1.0.2`, сборка `26705387`, Windows и Steam Deck).
+Система `Playrooms95`, реплики скрепки Балли, почта, магазин, 40-колоночный телетекст и кириллические шрифты (`v1.1`, Steam `1.0.2`, сборка `26705387`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v1.1 (0 .exe, ZIP)](https://github.com/neoru-droid/playrooms-ru/releases/latest)** · **VirusTotal:** [0/63](https://www.virustotal.com/gui/file/4b9fab800dc5879abc78e0a6fbd26742f531c04138fba644ef5d2107ec4922ab) · [Все версии](https://github.com/neoru-droid/playrooms-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
+**[Скачать русификатор v1.1 (ZIP)](https://github.com/neoru-droid/playrooms-ru/releases/latest)** · **VirusTotal:** [0/63](https://www.virustotal.com/gui/file/4b9fab800dc5879abc78e0a6fbd26742f531c04138fba644ef5d2107ec4922ab) · [Все версии](https://github.com/neoru-droid/playrooms-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
 
 ![Playrooms - Русификатор](docs/screenshots/cover_wide.png)
 
@@ -24,7 +24,7 @@ Playrooms/
 ```
 
 ## Что внутри
-- Меню, настройки, ночные предупреждения, `mail.exe`, `shop.exe`, `skills.exe`, гардероб роботов, сапёр «Шарики» и 177 реплик Балли.
+- Меню, настройки, ночные предупреждения, `mail.exe`, `shop.exe`, `skills.exe`, гардероб роботов, сапёр «Шарики» и реплики Балли.
 - Внутриигровой телевизор и 40-колоночный телетекст с сохранением цвета и выравнивания.
 - 4 кириллических шрифта игры (включая `Roboto Condensed` и пиксельный терминал).
 
@@ -46,7 +46,6 @@ Playrooms/
 ## Другие бесплатные русификаторы
 
 - [Am I Nima](https://github.com/neoru-droid/am-i-nima-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430)
-- [HARMA](https://github.com/neoru-droid/harma-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3846639642)
 - [Rekindled: Cozy Tavern Life](https://github.com/neoru-droid/rekindled-ru)
 - [The Magus Circle](https://github.com/neoru-droid/the-magus-circle-ru)
 - [Deleted Wiki: Clean Up the Lost Files](https://github.com/neoru-droid/deleted-wiki-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
