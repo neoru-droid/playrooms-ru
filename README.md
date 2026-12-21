@@ -1,16 +1,16 @@
-# Playrooms - Русификатор
+# Playrooms - Русификатор [RU]
 
-Система `Playrooms95`, реплики скрепки Балли, почта, магазин, 40-колоночный телетекст и кириллические шрифты (`v1.1`, Steam `1.0.2`, сборка `26705387`, Windows и Steam Deck).
+Полный перевод **2 396 строк** для `Playrooms` (`v1.2`, под патч Steam `1.0.9`, сборка `27546953`, Windows и Steam Deck): система `Playrooms95`, реплики скрепки Балли, почта, магазин, навыки, 40-колоночный телетекст, Зимнее событие в молле, Адвент-календарь, интеграция Twitch и кириллические шрифты.
 
 ## Скачать
-**[Скачать русификатор v1.1 (ZIP)](https://github.com/neoru-droid/playrooms-ru/releases/latest)** · **VirusTotal:** [0/63](https://www.virustotal.com/gui/file/4b9fab800dc5879abc78e0a6fbd26742f531c04138fba644ef5d2107ec4922ab) · [Все версии](https://github.com/neoru-droid/playrooms-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
+**[Скачать русификатор v1.2 (0 .exe, ZIP)](https://github.com/neoru-droid/playrooms-ru/releases/latest)** · **VirusTotal:** [0/58](https://www.virustotal.com/gui/file/13bce90d63719793f0b40e390ad78fbe99d8b0d29eda58c9ca692cf5fb7b6157) · [Все версии](https://github.com/neoru-droid/playrooms-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
 
 ![Playrooms - Русификатор](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив целиком и запустите `Playrooms-RU-Install.bat` -> **«Установить русификатор»**. Если игра установлена не в Steam или в нестандартной папке, выберите её кнопкой **«Обзор...»** в окне установщика.
+1. **Windows (без `.exe`):** закройте игру, распакуйте архив целиком и запустите `Playrooms-RU-Install.bat` -> **«Установить русификатор»**. Если игра установлена не в Steam или в нестандартной папке, выберите её кнопкой **«Обзор...»** в окне установщика.
 2. **Steam Deck / Linux:** распакуйте архив целиком и выполните `chmod +x install-steamdeck.sh && ./install-steamdeck.sh`.
-3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике (или `./install-steamdeck.sh --uninstall`).
+3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике (или `./install-steamdeck.sh --uninstall`) побайтно возвращает исходные файлы игры и не трогает посторонние файлы.
 
 После установки папка игры выглядит так:
 
@@ -20,13 +20,15 @@ Playrooms/
   Playrooms_Data/
     StreamingAssets/aa/catalog.bin
     StreamingAssets/aa/StandaloneWindows64/
+    sharedassets0.assets
+    sharedassets2.assets
   ru_backup_orig/
 ```
 
-## Что внутри
-- Меню, настройки, ночные предупреждения, `mail.exe`, `shop.exe`, `skills.exe`, гардероб роботов, сапёр «Шарики» и реплики Балли.
-- Внутриигровой телевизор и 40-колоночный телетекст с сохранением цвета и выравнивания.
-- 4 кириллических шрифта игры (включая `Roboto Condensed` и пиксельный терминал).
+## Что внутри v1.2 (под патч 1.0.9)
+- Все **2 396 строк**: основная игра (`1 438` строк) и **`958` новых строк** Зимнего события в молле (`Event`, `General`, `Popups`, `Skills`, Адвент-календарь, интеграция Twitch, новые реплики Балли и роботов).
+- Кириллица во всех шрифтах игры: `Roboto Condensed` (встроенный динамический fallback 1.0.9), пиксельный `VT323` (`Playrooms95` и телетекст) и заголовочный `Anton`.
+- Открытый словарь перевода в [`translations/playrooms_109_ru.json`](translations/playrooms_109_ru.json) под лицензией MIT.
 
 ## Скриншоты
 <details>
@@ -39,9 +41,9 @@ Playrooms/
 
 </details>
 
-Перевод сделан нейросетью и проверен в игре. Найдёте опечатку или косяк - пишите в [Issues](https://github.com/neoru-droid/playrooms-ru/issues).
+Перевод сделан с помощью нейросети. Если заметите опечатку, обрезку или неточность в новом Зимнем событии - напишите в [Issues](https://github.com/neoru-droid/playrooms-ru/issues) или предложите правку через Pull Request в `translations/`.
 
-[Релизы](https://github.com/neoru-droid/playrooms-ru/releases) · [MIT](LICENSE) (шрифты: `fonts/FONT_LICENSES.txt`) · Автор: `neoru-droid`
+[Страница игры](https://neoru-droid.com/games/playrooms/) · [Релизы](https://github.com/neoru-droid/playrooms-ru/releases) · [MIT](LICENSE) (шрифты: `fonts/FONT_LICENSES.txt`) · Автор: `neoru-droid`
 
 ## Другие бесплатные русификаторы
 
