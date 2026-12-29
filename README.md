@@ -41,7 +41,11 @@ Playrooms/
 
 </details>
 
-Перевод сделан с помощью нейросети. Если заметите опечатку, обрезку или неточность в новом Зимнем событии - напишите в [Issues](https://github.com/neoru-droid/playrooms-ru/issues) или предложите правку через Pull Request в `translations/`.
+## Обратная связь
+
+Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот в комментариях под [открытым постом перевода на Boosty](https://boosty.to/cd_tixo/posts/0008f686-0666-4398-a5c7-c8a5b6d26d69?utm_source=github&utm_medium=readme_feedback&utm_campaign=playrooms) (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/playrooms-ru/issues/new?template=translation_fix.md), поправлю.
+
+Правку словаря также можно предложить через Pull Request в `translations/`.
 
 [Страница игры](https://neoru-droid.com/games/playrooms/) · [Релизы](https://github.com/neoru-droid/playrooms-ru/releases) · [MIT](LICENSE) (шрифты: `fonts/FONT_LICENSES.txt`) · Автор: `neoru-droid`
 
